@@ -10,7 +10,7 @@ import sys
 
 
 # Set up your environment: change this to True, save, then click "Run tests".
-SETUP_DONE = False
+SETUP_DONE = True
 
 
 def main() -> int:
