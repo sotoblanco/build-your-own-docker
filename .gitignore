@@ -1,0 +1,8 @@
+# Created by Build Lab. Edit freely.
+__pycache__/
+*.pyc
+target/
+.DS_Store
+.env
+.buildlab-handshake
+.buildlab.json
