@@ -36,11 +36,10 @@ def main() -> int:
         print("usage: mydocker run <image> <command> [args...] | prepare <file> | token <image> | manifest <image>", file=sys.stderr)
         return 2
     image, command, args = sys.argv[2], sys.argv[3], sys.argv[4:]
-
-    # TODO (stage "Run a program"): run command with args and wait for it to finish.
-    print("not implemented yet", file=sys.stderr)
-    return 1
-
+    
+    import subprocess
+    completed = subprocess.run([command, *args])
+    return completed.returncode
 
 if __name__ == "__main__":
     sys.exit(main())
